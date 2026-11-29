@@ -3,13 +3,15 @@
 **一套画了 112 张图才稳定下来的配图方法：风格锁死，主体放开。**
 A reusable **image-generation skill** distilled from 112 verified outputs — pure-white background, black ink line art, grey washes, one muted orange-red accent, zero text.
 
-![8 张真实产出样本](preview-grid.webp)
+![16 张真实产出样本](preview-grid.webp)
 
 **看效果** → [预览页 preview.html](preview.html) · [介绍推文](sample-tweet.md)
 
-同一套视觉语言既能画八卡 GPU 服务器（前两张），也能画信任、好奇心、圈层链接这类没有实体的人文学概念。换主题不用从零描述风格。
+预览页把 16 张样本一张一张摊开，每张都配一句人话解释：先看 GPU 服务器，再看人与关系，最后看从笔记里挖出来的商业关键词。
 
-**Live deliverables**: those 112 images live in the local WorkBuddy workspace and Eagle library; this repo holds the method and 8 samples, not the archive.
+同一套视觉语言既能画八卡 GPU 服务器，也能画信任、好奇心、圈层链接这类没有实体的人文学概念。换主题不用从零描述风格。
+
+**Live deliverables**: those 112 images live in the local WorkBuddy workspace and Eagle library; this repo holds the method and 16 showcase samples, not the archive.
 
 ## Contents
 
@@ -36,7 +38,7 @@ editorial-comic-style/
 │   ├── white-background-conversion.md
 │   ├── monochrome_accent.py
 │   └── white_background.py
-└── samples/                          # 8 thumbnails: 2 GPU + 6 human/keyword
+└── samples/                          # 16 showcase images: 5 GPU + 8 human + 3 keyword
 ```
 
 ## Use as an agent skill
